@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "84048312798",
+    "project_id": "plannerapp-7f553",
+    "storage_bucket": "plannerapp-7f553.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84048312798:android:22b14b6aca93e1cc81054f",
+        "android_client_info": {
+          "package_name": "com.example.tourin_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84048312798-f6lo5bj5up5pdm1gupsd4pje5a94h35r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tourin_app",
+            "certificate_hash": "e04516de902d558da24d0c6d9f884a1e3aa4dc2c"
+          }
+        },
+        {
+          "client_id": "84048312798-th78bj870rre844k4301lpanc9vfqt6i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS7u3kVPoRusEiHTtE0C8tkasJB-mroaU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84048312798-th78bj870rre844k4301lpanc9vfqt6i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "84048312798-mqp7ghqvndr006kgb4tke1342mdfrk31.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tourinApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
