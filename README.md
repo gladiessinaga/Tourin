@@ -1,16 +1,31 @@
-# tourin_app
+# Tourin
 
-A new Flutter project.
+Tourin adalah sebuah aplikasi mobile sederhana yang dirancang untuk membantu pengguna mengatur itinerary perjalanan (trip planner). Aplikasi ini memungkinkan pengguna mencatat aktivitas perjalanan, mengelola budget yang dikeluarkan, serta menyimpan informasi reservasi tempat.
 
-## Getting Started
+## Anggota Kelompok
+- Gladies Margaret (231402034)
+- Sevilla Claudia Depari (231402058)
+- Fatimah Az Zahra (231402104)
+- Euprasia Enjelika (231402013)
+- Rizna Indah Tafshila (231402089)
 
-This project is a starting point for a Flutter application.
+## Fitur
+- Register dan Login
+- Membuat Trip
+- Menambahkan Aktivitas
+- Menambahkan Budget
+- Menambahkan Reservasi
+- Update Trip
+- Melihat Detail Trip
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
+- **Framework**: Flutter  
+- **Bahasa Pemrograman**: Dart  
+- **Backend**: Firebase  
+- **Database**: Cloud Firestore  
+- **Code Editor**: Visual Studio Code  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Kebutuhan Instalasi
+- Flutter SDK: **3.38.5**
+- JDK (Java Development Kit): **21**
+- Gradle: **8.14**
